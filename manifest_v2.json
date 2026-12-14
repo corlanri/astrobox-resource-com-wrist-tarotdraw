@@ -10,7 +10,7 @@
       "media/预览2-单抽结果.png"
     ],
     "icon": "media/图标.png",
-    "cover": "media/封面.png",
+    "cover": "media/极简塔罗抽牌横幅.webp",
     "author": [
       {
         "name": "MOCCHIYN",
@@ -22,27 +22,27 @@
   "downloads": {
     "xmb10": {
       "version": "1.0.1",
-      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "file_name": "downloads/tarot-1.0.1.resigned.rpk",
       "versionCode": 2
     },
     "xmb9": {
       "version": "1.0.1",
-      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "file_name": "downloads/tarot-1.0.1.resigned.rpk",
       "versionCode": 2
     },
     "xmb11": {
       "version": "1.0.1",
-      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "file_name": "downloads/tarot-1.0.1.resigned.rpk",
       "versionCode": 2
     },
     "xmb10nfc": {
       "version": "1.0.1",
-      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "file_name": "downloads/tarot-1.0.1.resigned.rpk",
       "versionCode": 2
     },
     "xmb11nfc": {
       "version": "1.0.1",
-      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "file_name": "downloads/tarot-1.0.1.resigned.rpk",
       "versionCode": 2
     }
   },
