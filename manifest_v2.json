@@ -1,0 +1,50 @@
+{
+  "item": {
+    "id": "com.wrist.tarotdraw",
+    "restype": "quick_app",
+    "name": "塔罗牌抽卡",
+    "description": "塔罗牌随机抽取，支持单抽和三抽，大阿尔卡纳和小阿尔卡纳可选，并查看简单的牌意。",
+    "preview": [
+      "media/预览1-首页.png",
+      "media/预览3-三抽结果.png",
+      "media/预览2-单抽结果.png"
+    ],
+    "icon": "media/图标.png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "MOCCHIYN",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.0.1",
+      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/tarot-1.0.1.debug.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
